@@ -1,9 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/simbolo-principal-fundo-escuro.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/simbolo-principal-fundo-claro.svg">
-  <img align="right" width="88" alt="Símbolo de Vitor Parras" src="assets/simbolo-principal-fundo-claro.svg">
-</picture>
-
 # Vitor Parras
 
 **Desenvolvedor sênior .NET e arquiteto de soluções, com foco em DevSecOps e no uso de IA para desenvolver software seguro.**
