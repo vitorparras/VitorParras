@@ -22,12 +22,10 @@ Sem personagem e sem promessa de atalho.
 
 ## VP Smart Systems
 
-VP Smart Systems é a empresa. Na consultoria, eu sou o responsável técnico. As frentes são:
+**Desenvolvimento, arquitetura e segurança de sistemas.** Na VP Smart Systems, fazemos software sob medida, do projeto à produção.
 
-- **Auditoria de segurança:** pentest, OWASP e relatórios.
-- **Avaliação de arquitetura e performance:** gargalos, integrações, infraestrutura e cloud.
-
-O foco são sistemas e SaaS feitos com IA sem base de segurança ou de escalabilidade.
+- **Arquitetura e performance:** avaliação de gargalos, integrações, infraestrutura e cloud.
+- **Segurança:** auditoria de segurança (pentest, OWASP e relatórios).
 
 ## Onde acompanhar
 
