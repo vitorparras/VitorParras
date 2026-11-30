@@ -9,7 +9,7 @@
 <br>
 <br>
 
-**Desenvolvedor sênior .NET · Arquiteto de soluções · DevSecOps · Pentester**
+**Desenvolvedor sênior .NET · Arquiteto de soluções · DevSecOps**
 
 <br>
 
