@@ -14,36 +14,20 @@ Construo software seguro, escalável e observável, combinando arquitetura de si
 
 ## Projetos em destaque
 
-| Projeto | O que tem hoje |
+| Projeto | Objetivo |
 | --- | --- |
-| [Project-Patterns-Implementation](https://github.com/vitorparras/Project-Patterns-Implementation) | Em construção. Há um exemplo de arquitetura: Minimal API em camadas com autenticação JWT, em ASP.NET Core 8. Os padrões de projeto estão planejados. |
-| [Secure-Development](https://github.com/vitorparras/Secure-Development) | Em construção. Já define o objetivo, a estrutura planejada e as convenções; o material sobre desenvolvimento seguro ainda vai entrar. |
-| [Data-Structures-and-Algorithms](https://github.com/vitorparras/Data-Structures-and-Algorithms) | Em construção. Estrutura e convenções definidas; as implementações ainda vão entrar, começando por Python. |
-| [DevOps-Projects](https://github.com/vitorparras/DevOps-Projects) | Em construção. Já tem um guia de comandos Docker em português e inglês; as outras áreas estão planejadas. |
+| [Project-Patterns-Implementation](https://github.com/vitorparras/Project-Patterns-Implementation) | Implementar na prática padrões de arquitetura e de projeto em C# e .NET, cada um com um exemplo executável e a explicação do problema que resolve e de seus trade-offs. |
+| [Secure-Development](https://github.com/vitorparras/Secure-Development) | Ser um guia prático para quem desenvolve e quer entregar software seguro sem precisar virar especialista em segurança em tempo integral: o que fazer, por quê e como verificar. |
+| [Data-Structures-and-Algorithms](https://github.com/vitorparras/Data-Structures-and-Algorithms) | Reunir implementações e explicações de estruturas de dados e algoritmos clássicos, organizadas por tema, para estudo e consulta rápida. |
+| [DevOps-Projects](https://github.com/vitorparras/DevOps-Projects) | Reunir referências e projetos práticos de DevOps (Docker, pipelines de CI/CD, Kubernetes, infraestrutura como código e observabilidade), em português e inglês. |
 
 ## Contribuições em software livre
 
-Pull requests recentes aceitos em projetos de outras pessoas e organizações.
+Projetos de outras pessoas e organizações em que tive contribuições aceitas.
 
-| Projeto | O que foi feito | PR |
-| --- | --- | --- |
-| [LibreSign](https://github.com/LibreSign/libresign): assinatura de documentos | Separação das buscas de solicitações de assinatura, documentos e arquivos em um novo `AccountFileService`. | [#8825](https://github.com/LibreSign/libresign/pull/8825) |
-| LibreSign | Extração do ciclo de vida do certificado da conta para um novo `AccountCertificateService`. | [#8804](https://github.com/LibreSign/libresign/pull/8804) |
-| LibreSign | Preferências da conta movidas do `AccountService` para o `AccountSettingsProvider`. | [#8731](https://github.com/LibreSign/libresign/pull/8731) |
-| LibreSign | Elementos visíveis da assinatura movidos para o `SignerElementsService`. | [#8724](https://github.com/LibreSign/libresign/pull/8724) |
-| LibreSign | Correção de consultas que podiam devolver dados de um UUID anterior, com testes de regressão. | [#8720](https://github.com/LibreSign/libresign/pull/8720) |
-| [Suzaku](https://github.com/Yamato-Security/suzaku): threat hunting e forense em logs de nuvem | Correção para a saída bruta (`--raw-output`) manter o enriquecimento GeoIP. | [#193](https://github.com/Yamato-Security/suzaku/pull/193) |
-| [MyIP](https://github.com/jason5ng32/MyIP): ferramentas de IP | Tradução para português do Brasil do checklist de segurança e do histórico de versões. | [#455](https://github.com/jason5ng32/MyIP/pull/455) |
-| MyIP | README em português do Brasil. | [#458](https://github.com/jason5ng32/MyIP/pull/458) |
-
-## Áreas de atuação
-
-- **Arquitetura:** desenho de sistemas escaláveis e das integrações entre eles, com comunicação assíncrona e padrões de resiliência.
-- **Backend:** APIs, serviços, integrações e fluxos transacionais.
-- **Desenvolvimento seguro:** Secure SDLC, revisão segura de código, análise de riscos e hardening.
-- **Segurança ofensiva:** testes de invasão (pentest), OWASP e elaboração de relatórios.
-- **DevSecOps e operação:** CI/CD, rastreamento distribuído, monitoramento e solução de problemas em produção.
-- **IA no desenvolvimento:** agentes e fluxos automatizados com revisão humana, da análise de requisitos aos testes e à documentação.
+- [LibreSign](https://github.com/LibreSign/libresign): software livre de assinatura eletrônica e digital de PDFs e documentos, que roda como aplicativo do Nextcloud.
+- [Suzaku](https://github.com/Yamato-Security/suzaku): ferramenta em Rust para threat hunting e geração de linhas do tempo para análise forense em logs de nuvem.
+- [MyIP](https://github.com/jason5ng32/MyIP): conjunto de ferramentas de IP em código aberto, com consulta de IP, testes de conectividade e detecção de vazamentos de WebRTC e DNS.
 
 ## Formação e certificações
 
