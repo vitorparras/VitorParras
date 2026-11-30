@@ -1,4 +1,8 @@
-# Vitor Parras
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/assinatura-horizontal-fundo-escuro.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/assinatura-horizontal-fundo-claro.svg">
+  <img width="420" alt="Vitor Parras" src="assets/assinatura-horizontal-fundo-claro.svg">
+</picture>
 
 **Desenvolvedor sênior .NET e arquiteto de soluções, com foco em DevSecOps e no uso de IA para desenvolver software seguro.**
 
