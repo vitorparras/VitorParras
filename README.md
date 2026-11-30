@@ -6,39 +6,38 @@
 
 # Vitor Parras
 
-**Desenvolvedor Sênior .NET | Arquiteto de Soluções | DevSecOps | IA Aplicada ao Desenvolvimento Seguro**
+**Desenvolvedor sênior .NET e arquiteto de soluções, com foco em DevSecOps e no uso de IA para desenvolver software seguro.**
 
-Construo software seguro, escalável e observável, combinando arquitetura de sistemas, engenharia backend, DevSecOps e inteligência artificial aplicada ao ciclo de vida do desenvolvimento de software. Também sou pentester.
+Projeto e construo sistemas do desenho da arquitetura até a produção, tratando segurança, escalabilidade e observabilidade como parte do projeto desde o início, e não como ajuste no fim. Também atuo como pentester: testo os sistemas do ponto de vista de quem tenta invadi-los.
 
 [Site](https://vitorparras.com/) · [LinkedIn](https://www.linkedin.com/in/vitorparras/) · [contato@vitorparras.com](mailto:contato@vitorparras.com)
 
 ## Projetos em destaque
 
-| Projeto | Objetivo |
-| --- | --- |
-| [Project-Patterns-Implementation](https://github.com/vitorparras/Project-Patterns-Implementation) | Implementar na prática padrões de arquitetura e de projeto em C# e .NET, cada um com um exemplo executável e a explicação do problema que resolve e de seus trade-offs. |
-| [Secure-Development](https://github.com/vitorparras/Secure-Development) | Ser um guia prático para quem desenvolve e quer entregar software seguro sem precisar virar especialista em segurança em tempo integral: o que fazer, por quê e como verificar. |
-| [Data-Structures-and-Algorithms](https://github.com/vitorparras/Data-Structures-and-Algorithms) | Reunir implementações e explicações de estruturas de dados e algoritmos clássicos, organizadas por tema, para estudo e consulta rápida. |
-| [DevOps-Projects](https://github.com/vitorparras/DevOps-Projects) | Reunir referências e projetos práticos de DevOps (Docker, pipelines de CI/CD, Kubernetes, infraestrutura como código e observabilidade), em português e inglês. |
+- **[Project-Patterns-Implementation](https://github.com/vitorparras/Project-Patterns-Implementation)**: padrões de arquitetura e de projeto em C# e .NET, aplicados na prática. Cada padrão vem com um exemplo executável, o problema que ele resolve e o custo de adotá-lo.
+- **[Secure-Development](https://github.com/vitorparras/Secure-Development)**: guia prático de desenvolvimento seguro para quem programa sem ser especialista em segurança. Mostra o que fazer, por que fazer e como verificar se foi bem feito.
+- **[Data-Structures-and-Algorithms](https://github.com/vitorparras/Data-Structures-and-Algorithms)**: estruturas de dados e algoritmos clássicos, implementados e explicados, organizados por tema para estudo e consulta.
+- **[DevOps-Projects](https://github.com/vitorparras/DevOps-Projects)**: referências e projetos práticos de DevOps, como Docker, pipelines de CI/CD, Kubernetes, infraestrutura como código e observabilidade, em português e em inglês.
 
-## Contribuições em software livre
+## Contribuições em código aberto
 
-Projetos de outras pessoas e organizações em que tive contribuições aceitas.
+Projetos de outras pessoas e organizações que aceitaram contribuições minhas.
 
-- [LibreSign](https://github.com/LibreSign/libresign): software livre de assinatura eletrônica e digital de PDFs e documentos, que roda como aplicativo do Nextcloud.
-- [Suzaku](https://github.com/Yamato-Security/suzaku): ferramenta em Rust para threat hunting e geração de linhas do tempo para análise forense em logs de nuvem.
-- [MyIP](https://github.com/jason5ng32/MyIP): conjunto de ferramentas de IP em código aberto, com consulta de IP, testes de conectividade e detecção de vazamentos de WebRTC e DNS.
+- **[LibreSign](https://github.com/LibreSign/libresign)**: assinatura eletrônica e digital de documentos em PDF, integrada ao Nextcloud.
+- **[Suzaku](https://github.com/Yamato-Security/suzaku)**: ferramenta em Rust para caça a ameaças (threat hunting) e análise forense de logs de nuvem, com geração de linhas do tempo.
+- **[MyIP](https://github.com/jason5ng32/MyIP)**: conjunto de ferramentas de rede para consultar IPs, testar a conectividade e detectar vazamentos de DNS e WebRTC.
+- **[Clippy Vision](https://github.com/protocorn/clippy-vision)**: assistente de IA que roda inteiramente no computador e acompanha a tela para entender o contexto do usuário, sem enviar dados para a nuvem.
 
 ## Formação e certificações
 
-- Mestrado em Ciência da Computação, com foco em IA e Cibersegurança, pela Universidade Tecnológica Federal do Paraná (UTFPR) (Em andamento).
-- Curso Full Cycle com foco em IA (Em andamento).
-- MBA em Software Architecture pela FIAP.
-- MBA em Segurança da Informação pela Unoeste.
-- Professional Pentest v2021 (SYCP).
-- Análise e Desenvolvimento de Sistemas.
+- Mestrado em Ciência da Computação, com ênfase em IA e cibersegurança, pela Universidade Tecnológica Federal do Paraná (UTFPR), em andamento
+- MBA em Software Architecture pela FIAP
+- MBA em Segurança da Informação pela Unoeste
+- Análise e Desenvolvimento de Sistemas
+- Full Cycle, com foco em IA, em andamento
+- Professional Pentest v2021 (SYCP)
 
-## No GitHub
+## Atividade no GitHub
 
 <p>
   <picture>
