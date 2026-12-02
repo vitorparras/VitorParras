@@ -106,38 +106,6 @@ Projetos de outras pessoas e organizações que aceitaram contribuições minhas
 
 <br>
 
-## Formação
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Acadêmica</b>
-      <br><br>
-      Mestrado em Ciência da Computação, com ênfase em IA e cibersegurança<br>
-      <sub>Universidade Tecnológica Federal do Paraná (UTFPR) · em andamento</sub>
-      <br><br>
-      MBA em Software Architecture<br>
-      <sub>FIAP</sub>
-      <br><br>
-      MBA em Segurança da Informação<br>
-      <sub>Unoeste</sub>
-      <br><br>
-      Análise e Desenvolvimento de Sistemas
-    </td>
-    <td width="50%" valign="top">
-      <b>Cursos e certificações</b>
-      <br><br>
-      Professional Pentest v2021<br>
-      <sub>SYCP</sub>
-      <br><br>
-      Full Cycle, com foco em IA<br>
-      <sub>em andamento</sub>
-    </td>
-  </tr>
-</table>
-
-<br>
-
 ## Atividade no GitHub
 
 <div align="center">
