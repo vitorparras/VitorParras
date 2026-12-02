@@ -110,11 +110,11 @@ Projetos de outras pessoas e organizações que aceitaram contribuições minhas
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vitorparras&locale=pt-br&show_icons=true&hide=stars&hide_rank=true&hide_border=true&disable_animations=true&bg_color=00000000&title_color=f1efe9&text_color=d6d4cf&icon_color=9a7d4c">
-    <img height="165" alt="Estatísticas do GitHub de vitorparras" src="https://github-readme-stats.vercel.app/api?username=vitorparras&locale=pt-br&show_icons=true&hide=stars&hide_rank=true&hide_border=true&disable_animations=true&bg_color=00000000&title_color=141416&text_color=2c2c2e&icon_color=9a7d4c">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/stats-escuro.svg">
+    <img height="165" alt="Estatísticas do GitHub de vitorparras" src="./assets/cards/stats-claro.svg">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vitorparras&locale=pt-br&layout=compact&hide_border=true&disable_animations=true&bg_color=00000000&title_color=f1efe9&text_color=d6d4cf">
-    <img height="165" alt="Linguagens mais usadas nos repositórios de vitorparras" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vitorparras&locale=pt-br&layout=compact&hide_border=true&disable_animations=true&bg_color=00000000&title_color=141416&text_color=2c2c2e">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/linguagens-escuro.svg">
+    <img height="165" alt="Linguagens mais usadas nos repositórios de vitorparras" src="./assets/cards/linguagens-claro.svg">
   </picture>
 </div>
