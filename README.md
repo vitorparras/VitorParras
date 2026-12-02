@@ -75,31 +75,26 @@ Projetos de outras pessoas e organizações que aceitaram contribuições minhas
   <tr>
     <th align="left">Projeto</th>
     <th align="left">O que é</th>
-    <th align="left">Linguagem</th>
     <th align="left">Estrelas</th>
   </tr>
   <tr>
     <td><a href="https://github.com/LibreSign/libresign"><b>LibreSign</b></a></td>
     <td>Assinatura eletrônica e digital de documentos em PDF, integrada ao Nextcloud.</td>
-    <td><img alt="PHP" src="https://img.shields.io/badge/PHP-141416?style=flat-square&logo=php&logoColor=f1efe9"></td>
     <td><img alt="Estrelas do LibreSign" src="https://img.shields.io/github/stars/LibreSign/libresign?style=flat-square&label=%E2%98%85&labelColor=141416&color=9a7d4c"></td>
   </tr>
   <tr>
     <td><a href="https://github.com/Yamato-Security/suzaku"><b>Suzaku</b></a></td>
     <td>Caça a ameaças (threat hunting) e análise forense de logs de nuvem, com geração de linhas do tempo.</td>
-    <td><img alt="Rust" src="https://img.shields.io/badge/Rust-141416?style=flat-square&logo=rust&logoColor=f1efe9"></td>
     <td><img alt="Estrelas do Suzaku" src="https://img.shields.io/github/stars/Yamato-Security/suzaku?style=flat-square&label=%E2%98%85&labelColor=141416&color=9a7d4c"></td>
   </tr>
   <tr>
     <td><a href="https://github.com/jason5ng32/MyIP"><b>MyIP</b></a></td>
     <td>Ferramentas de rede para consultar IPs, testar a conectividade e detectar vazamentos de DNS e WebRTC.</td>
-    <td><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-141416?style=flat-square&logo=javascript&logoColor=f1efe9"></td>
     <td><img alt="Estrelas do MyIP" src="https://img.shields.io/github/stars/jason5ng32/MyIP?style=flat-square&label=%E2%98%85&labelColor=141416&color=9a7d4c"></td>
   </tr>
   <tr>
     <td><a href="https://github.com/protocorn/clippy-vision"><b>Clippy Vision</b></a></td>
     <td>Assistente de IA que roda inteiramente no computador e acompanha a tela para entender o contexto, sem enviar dados para a nuvem.</td>
-    <td><img alt="Python" src="https://img.shields.io/badge/Python-141416?style=flat-square&logo=python&logoColor=f1efe9"></td>
     <td><img alt="Estrelas do Clippy Vision" src="https://img.shields.io/github/stars/protocorn/clippy-vision?style=flat-square&label=%E2%98%85&labelColor=141416&color=9a7d4c"></td>
   </tr>
 </table>
