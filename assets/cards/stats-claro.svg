@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Estat&#237;sticas do GitHub de VITOR PARRAS, Rank: B+</title>
-        <desc id="descId">Total de Commits  (Ano passado) : 794, Total de PRs: 624, Total de Issues: 651, Contribuiu para (ano passado): 10</desc>
+        <desc id="descId">Total de Commits  (Ano passado) : 814, Total de PRs: 643, Total de Issues: 671, Contribuiu para (ano passado): 10</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 118.47147365830044;
+        stroke-dashoffset: 118.2189225783495;
       }
     }
   
@@ -158,7 +158,7 @@
         x="274.01"
         y="12.5"
         data-testid="commits"
-      >794</text>
+      >814</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -173,7 +173,7 @@
         x="274.01"
         y="12.5"
         data-testid="prs"
-      >624</text>
+      >643</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -188,7 +188,7 @@
         x="274.01"
         y="12.5"
         data-testid="issues"
-      >651</text>
+      >671</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
